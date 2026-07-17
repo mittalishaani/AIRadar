@@ -1,0 +1,4 @@
+time,account_id,region,instance_id,instance_name,private_ip,public_ip,state,ssm_online,scan_status,has_ai_usage,confidence,indicator_count,serving_process_count,ml_import_process_count,model_file_process_count,validated_model_file_count,container_process_hit_count,network_match_count,model_cache_hit_count,download_history_hit_count,error
+2026-07-17T05:54:35.086783+00:00,565139240937,us-east-1,i-0703e84a40208ff55,inst2,172.31.16.157,98.81.154.97,running,false,skipped,false,none,0,0,0,0,0,0,0,0,0,instance_not_ssm_online
+2026-07-17T05:54:35.086939+00:00,565139240937,us-east-1,i-072315843294f0b46,my web server,172.31.20.105,18.234.172.79,running,false,skipped,false,none,0,0,0,0,0,0,0,0,0,instance_not_ssm_online
+2026-07-17T05:54:39.772415+00:00,565139240937,us-east-1,i-0211eff499fc490b7,huggingface-ml-instance,172.31.44.242,52.205.131.19,running,true,ok,true,medium,40,0,0,7,7,0,0,30,3,

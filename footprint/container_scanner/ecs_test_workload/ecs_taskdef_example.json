@@ -1,0 +1,32 @@
+{
+  "family": "ai-usage-test-workload",
+  "networkMode": "awsvpc",
+  "requiresCompatibilities": ["FARGATE"],
+  "cpu": "256",
+  "memory": "512",
+  "executionRoleArn": "arn:aws:iam::<ACCOUNT_ID>:role/ecsTaskExecutionRole",
+  "taskRoleArn": "arn:aws:iam::<ACCOUNT_ID>:role/ecsAiUsageTestTaskRole",
+  "containerDefinitions": [
+    {
+      "name": "ai-signal-emitter",
+      "image": "<ACCOUNT_ID>.dkr.ecr.<REGION>.amazonaws.com/ai-usage-test-workload:latest",
+      "essential": true,
+      "environment": [
+        { "name": "MODEL_FILE", "value": "/models/demo-tiny-model.gguf" },
+        { "name": "MODEL_REPO", "value": "https://huggingface.co/openai-community/gpt2" },
+        { "name": "AI_PACKAGES", "value": "huggingface-hub,transformers,onnxruntime" },
+        { "name": "CLOUD_HINT", "value": "bedrock:InvokeModel" },
+        { "name": "LOG_INTERVAL_SECONDS", "value": "20" },
+        { "name": "MAX_ITERS", "value": "30" }
+      ],
+      "logConfiguration": {
+        "logDriver": "awslogs",
+        "options": {
+          "awslogs-group": "/ecs/ai-usage-test-workload",
+          "awslogs-region": "<REGION>",
+          "awslogs-stream-prefix": "ecs"
+        }
+      }
+    }
+  ]
+}

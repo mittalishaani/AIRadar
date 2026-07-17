@@ -1,0 +1,518 @@
+{
+  "scan_time": "2026-07-09T10:33:52.834269+00:00",
+  "agent": "inventory_sidecar_agent",
+  "metadata": {
+    "platform": "ecs",
+    "task": {
+      "Cluster": "arn:aws:ecs:us-east-1:565139240937:cluster/gemma-cluster",
+      "TaskARN": "arn:aws:ecs:us-east-1:565139240937:task/gemma-cluster/ee6ae85e9b3d4716895a77c8c004b745",
+      "Family": "ai-task-def-sidecar",
+      "Revision": "24",
+      "DesiredStatus": "RUNNING",
+      "KnownStatus": "RUNNING",
+      "Limits": {
+        "CPU": 1,
+        "Memory": 3072
+      },
+      "PullStartedAt": "2026-07-09T10:33:43.177979951Z",
+      "PullStoppedAt": "2026-07-09T10:33:49.362007005Z",
+      "AvailabilityZone": "us-east-1e",
+      "LaunchType": "FARGATE",
+      "Containers": [
+        {
+          "DockerId": "ee6ae85e9b3d4716895a77c8c004b745-0434965980",
+          "Name": "ai-test-container",
+          "DockerName": "ai-test-container",
+          "Image": "565139240937.dkr.ecr.us-east-1.amazonaws.com/gemma4:latest",
+          "ImageID": "sha256:d6edadb339fc33872122a553f4347d4931868c0cb33cb39d5c6ef0b6832b9fdd",
+          "Labels": {
+            "com.amazonaws.ecs.cluster": "arn:aws:ecs:us-east-1:565139240937:cluster/gemma-cluster",
+            "com.amazonaws.ecs.container-name": "ai-test-container",
+            "com.amazonaws.ecs.task-arn": "arn:aws:ecs:us-east-1:565139240937:task/gemma-cluster/ee6ae85e9b3d4716895a77c8c004b745",
+            "com.amazonaws.ecs.task-definition-family": "ai-task-def-sidecar",
+            "com.amazonaws.ecs.task-definition-version": "24"
+          },
+          "DesiredStatus": "RUNNING",
+          "KnownStatus": "RUNNING",
+          "Limits": {
+            "CPU": 2
+          },
+          "CreatedAt": "2026-07-09T10:33:51.677098356Z",
+          "StartedAt": "2026-07-09T10:33:51.677098356Z",
+          "Type": "NORMAL",
+          "LogDriver": "awslogs",
+          "LogOptions": {
+            "awslogs-create-group": "true",
+            "awslogs-group": "/ecs/ai-task-def-sidecar",
+            "awslogs-region": "us-east-1",
+            "awslogs-stream": "ecs/ai-test-container/ee6ae85e9b3d4716895a77c8c004b745",
+            "mode": "non-blocking"
+          },
+          "ContainerARN": "arn:aws:ecs:us-east-1:565139240937:container/gemma-cluster/ee6ae85e9b3d4716895a77c8c004b745/85cdd254-1c1b-4b37-b780-e3341d30ef8e",
+          "Networks": [
+            {
+              "NetworkMode": "awsvpc",
+              "IPv4Addresses": [
+                "172.31.60.203"
+              ],
+              "AttachmentIndex": 0,
+              "MACAddress": "06:82:20:67:28:07",
+              "IPv4SubnetCIDRBlock": "172.31.48.0/20",
+              "DomainNameServers": [
+                "172.31.0.2"
+              ],
+              "DomainNameSearchList": [
+                "ec2.internal"
+              ],
+              "PrivateDNSName": "ip-172-31-60-203.ec2.internal",
+              "SubnetGatewayIpv4Address": "172.31.48.1/20"
+            }
+          ],
+          "Snapshotter": "overlayfs"
+        },
+        {
+          "DockerId": "ee6ae85e9b3d4716895a77c8c004b745-1080623096",
+          "Name": "ai-inventory-sidecar",
+          "DockerName": "ai-inventory-sidecar",
+          "Image": "565139240937.dkr.ecr.us-east-1.amazonaws.com/ai-inventory-final:latest",
+          "ImageID": "sha256:9895d337e98d86bd06393c15c80530fcd30b79f58e18a0df9e046460798f8229",
+          "Labels": {
+            "com.amazonaws.ecs.cluster": "arn:aws:ecs:us-east-1:565139240937:cluster/gemma-cluster",
+            "com.amazonaws.ecs.container-name": "ai-inventory-sidecar",
+            "com.amazonaws.ecs.task-arn": "arn:aws:ecs:us-east-1:565139240937:task/gemma-cluster/ee6ae85e9b3d4716895a77c8c004b745",
+            "com.amazonaws.ecs.task-definition-family": "ai-task-def-sidecar",
+            "com.amazonaws.ecs.task-definition-version": "24"
+          },
+          "DesiredStatus": "RUNNING",
+          "KnownStatus": "RUNNING",
+          "Limits": {
+            "CPU": 64,
+            "Memory": 128
+          },
+          "CreatedAt": "2026-07-09T10:33:51.738147982Z",
+          "StartedAt": "2026-07-09T10:33:51.738147982Z",
+          "Type": "NORMAL",
+          "LogDriver": "awslogs",
+          "LogOptions": {
+            "awslogs-group": "/ecs/ai-task-def-sidecar",
+            "awslogs-region": "us-east-1",
+            "awslogs-stream": "ai-inventory-sidecar/ai-inventory-sidecar/ee6ae85e9b3d4716895a77c8c004b745",
+            "mode": "non-blocking"
+          },
+          "ContainerARN": "arn:aws:ecs:us-east-1:565139240937:container/gemma-cluster/ee6ae85e9b3d4716895a77c8c004b745/103fcdbc-6315-4ed7-b75b-d05a8981b2ba",
+          "Networks": [
+            {
+              "NetworkMode": "awsvpc",
+              "IPv4Addresses": [
+                "172.31.60.203"
+              ],
+              "AttachmentIndex": 0,
+              "MACAddress": "06:82:20:67:28:07",
+              "IPv4SubnetCIDRBlock": "172.31.48.0/20",
+              "DomainNameServers": [
+                "172.31.0.2"
+              ],
+              "DomainNameSearchList": [
+                "ec2.internal"
+              ],
+              "PrivateDNSName": "ip-172-31-60-203.ec2.internal",
+              "SubnetGatewayIpv4Address": "172.31.48.1/20"
+            }
+          ],
+          "Snapshotter": "overlayfs"
+        },
+        {
+          "DockerId": "ee6ae85e9b3d4716895a77c8c004b745-3617333034-internal",
+          "Name": "aws-fargate-pause",
+          "DockerName": "aws-fargate-pause",
+          "Image": "aws-fargate-pause",
+          "ImageID": "sha256:259303732263c7cb7d489cb2885a3e1301df6561b2867cfa04bdcc1969796dd2",
+          "Labels": {
+            "com.amazonaws.ecs.cluster": "arn:aws:ecs:us-east-1:565139240937:cluster/gemma-cluster",
+            "com.amazonaws.ecs.container-name": "aws-fargate-pause",
+            "com.amazonaws.ecs.task-arn": "arn:aws:ecs:us-east-1:565139240937:task/gemma-cluster/ee6ae85e9b3d4716895a77c8c004b745",
+            "com.amazonaws.ecs.task-definition-family": "ai-task-def-sidecar",
+            "com.amazonaws.ecs.task-definition-version": "24"
+          },
+          "DesiredStatus": "RUNNING",
+          "KnownStatus": "RUNNING",
+          "Limits": {},
+          "CreatedAt": "2026-07-09T10:33:51.264995643Z",
+          "StartedAt": "2026-07-09T10:33:51.264995643Z",
+          "Type": "NORMAL",
+          "Networks": [
+            {
+              "NetworkMode": "awsvpc",
+              "IPv4Addresses": [
+                "172.31.60.203"
+              ],
+              "AttachmentIndex": 0,
+              "MACAddress": "06:82:20:67:28:07",
+              "IPv4SubnetCIDRBlock": "172.31.48.0/20",
+              "DomainNameServers": [
+                "172.31.0.2"
+              ],
+              "DomainNameSearchList": [
+                "ec2.internal"
+              ],
+              "PrivateDNSName": "ip-172-31-60-203.ec2.internal",
+              "SubnetGatewayIpv4Address": "172.31.48.1/20"
+            }
+          ],
+          "Snapshotter": "overlayfs"
+        }
+      ],
+      "ServiceName": "ai-task-def-sidecar-service-f7bw5h5a",
+      "Group": "service:ai-task-def-sidecar-service-f7bw5h5a",
+      "ClockDrift": {
+        "ClockErrorBound": 1.541984,
+        "ReferenceTimestamp": "2026-07-09T10:33:05Z",
+        "ClockSynchronizationStatus": "SYNCHRONIZED"
+      },
+      "EphemeralStorageMetrics": {
+        "Utilized": 403,
+        "Reserved": 20496
+      },
+      "FaultInjectionEnabled": false,
+      "AvailabilityZoneID": "use1-az3"
+    },
+    "container": {
+      "DockerId": "ee6ae85e9b3d4716895a77c8c004b745-1080623096",
+      "Name": "ai-inventory-sidecar",
+      "DockerName": "ai-inventory-sidecar",
+      "Image": "565139240937.dkr.ecr.us-east-1.amazonaws.com/ai-inventory-final:latest",
+      "ImageID": "sha256:9895d337e98d86bd06393c15c80530fcd30b79f58e18a0df9e046460798f8229",
+      "Labels": {
+        "com.amazonaws.ecs.cluster": "arn:aws:ecs:us-east-1:565139240937:cluster/gemma-cluster",
+        "com.amazonaws.ecs.container-name": "ai-inventory-sidecar",
+        "com.amazonaws.ecs.task-arn": "arn:aws:ecs:us-east-1:565139240937:task/gemma-cluster/ee6ae85e9b3d4716895a77c8c004b745",
+        "com.amazonaws.ecs.task-definition-family": "ai-task-def-sidecar",
+        "com.amazonaws.ecs.task-definition-version": "24"
+      },
+      "DesiredStatus": "RUNNING",
+      "KnownStatus": "RUNNING",
+      "Limits": {
+        "CPU": 64,
+        "Memory": 128
+      },
+      "CreatedAt": "2026-07-09T10:33:51.738147982Z",
+      "StartedAt": "2026-07-09T10:33:51.738147982Z",
+      "Type": "NORMAL",
+      "LogDriver": "awslogs",
+      "LogOptions": {
+        "awslogs-group": "/ecs/ai-task-def-sidecar",
+        "awslogs-region": "us-east-1",
+        "awslogs-stream": "ai-inventory-sidecar/ai-inventory-sidecar/ee6ae85e9b3d4716895a77c8c004b745",
+        "mode": "non-blocking"
+      },
+      "ContainerARN": "arn:aws:ecs:us-east-1:565139240937:container/gemma-cluster/ee6ae85e9b3d4716895a77c8c004b745/103fcdbc-6315-4ed7-b75b-d05a8981b2ba",
+      "Networks": [
+        {
+          "NetworkMode": "awsvpc",
+          "IPv4Addresses": [
+            "172.31.60.203"
+          ],
+          "AttachmentIndex": 0,
+          "MACAddress": "06:82:20:67:28:07",
+          "IPv4SubnetCIDRBlock": "172.31.48.0/20",
+          "DomainNameServers": [
+            "172.31.0.2"
+          ],
+          "DomainNameSearchList": [
+            "ec2.internal"
+          ],
+          "PrivateDNSName": "ip-172-31-60-203.ec2.internal",
+          "SubnetGatewayIpv4Address": "172.31.48.1/20"
+        }
+      ],
+      "Snapshotter": "overlayfs"
+    },
+    "containers": [
+      {
+        "DockerId": "ee6ae85e9b3d4716895a77c8c004b745-0434965980",
+        "Name": "ai-test-container",
+        "DockerName": "ai-test-container",
+        "Image": "565139240937.dkr.ecr.us-east-1.amazonaws.com/gemma4:latest",
+        "ImageID": "sha256:d6edadb339fc33872122a553f4347d4931868c0cb33cb39d5c6ef0b6832b9fdd",
+        "Labels": {
+          "com.amazonaws.ecs.cluster": "arn:aws:ecs:us-east-1:565139240937:cluster/gemma-cluster",
+          "com.amazonaws.ecs.container-name": "ai-test-container",
+          "com.amazonaws.ecs.task-arn": "arn:aws:ecs:us-east-1:565139240937:task/gemma-cluster/ee6ae85e9b3d4716895a77c8c004b745",
+          "com.amazonaws.ecs.task-definition-family": "ai-task-def-sidecar",
+          "com.amazonaws.ecs.task-definition-version": "24"
+        },
+        "DesiredStatus": "RUNNING",
+        "KnownStatus": "RUNNING",
+        "Limits": {
+          "CPU": 2
+        },
+        "CreatedAt": "2026-07-09T10:33:51.677098356Z",
+        "StartedAt": "2026-07-09T10:33:51.677098356Z",
+        "Type": "NORMAL",
+        "LogDriver": "awslogs",
+        "LogOptions": {
+          "awslogs-create-group": "true",
+          "awslogs-group": "/ecs/ai-task-def-sidecar",
+          "awslogs-region": "us-east-1",
+          "awslogs-stream": "ecs/ai-test-container/ee6ae85e9b3d4716895a77c8c004b745",
+          "mode": "non-blocking"
+        },
+        "ContainerARN": "arn:aws:ecs:us-east-1:565139240937:container/gemma-cluster/ee6ae85e9b3d4716895a77c8c004b745/85cdd254-1c1b-4b37-b780-e3341d30ef8e",
+        "Networks": [
+          {
+            "NetworkMode": "awsvpc",
+            "IPv4Addresses": [
+              "172.31.60.203"
+            ],
+            "AttachmentIndex": 0,
+            "MACAddress": "06:82:20:67:28:07",
+            "IPv4SubnetCIDRBlock": "172.31.48.0/20",
+            "DomainNameServers": [
+              "172.31.0.2"
+            ],
+            "DomainNameSearchList": [
+              "ec2.internal"
+            ],
+            "PrivateDNSName": "ip-172-31-60-203.ec2.internal",
+            "SubnetGatewayIpv4Address": "172.31.48.1/20"
+          }
+        ],
+        "Snapshotter": "overlayfs"
+      },
+      {
+        "DockerId": "ee6ae85e9b3d4716895a77c8c004b745-1080623096",
+        "Name": "ai-inventory-sidecar",
+        "DockerName": "ai-inventory-sidecar",
+        "Image": "565139240937.dkr.ecr.us-east-1.amazonaws.com/ai-inventory-final:latest",
+        "ImageID": "sha256:9895d337e98d86bd06393c15c80530fcd30b79f58e18a0df9e046460798f8229",
+        "Labels": {
+          "com.amazonaws.ecs.cluster": "arn:aws:ecs:us-east-1:565139240937:cluster/gemma-cluster",
+          "com.amazonaws.ecs.container-name": "ai-inventory-sidecar",
+          "com.amazonaws.ecs.task-arn": "arn:aws:ecs:us-east-1:565139240937:task/gemma-cluster/ee6ae85e9b3d4716895a77c8c004b745",
+          "com.amazonaws.ecs.task-definition-family": "ai-task-def-sidecar",
+          "com.amazonaws.ecs.task-definition-version": "24"
+        },
+        "DesiredStatus": "RUNNING",
+        "KnownStatus": "RUNNING",
+        "Limits": {
+          "CPU": 64,
+          "Memory": 128
+        },
+        "CreatedAt": "2026-07-09T10:33:51.738147982Z",
+        "StartedAt": "2026-07-09T10:33:51.738147982Z",
+        "Type": "NORMAL",
+        "LogDriver": "awslogs",
+        "LogOptions": {
+          "awslogs-group": "/ecs/ai-task-def-sidecar",
+          "awslogs-region": "us-east-1",
+          "awslogs-stream": "ai-inventory-sidecar/ai-inventory-sidecar/ee6ae85e9b3d4716895a77c8c004b745",
+          "mode": "non-blocking"
+        },
+        "ContainerARN": "arn:aws:ecs:us-east-1:565139240937:container/gemma-cluster/ee6ae85e9b3d4716895a77c8c004b745/103fcdbc-6315-4ed7-b75b-d05a8981b2ba",
+        "Networks": [
+          {
+            "NetworkMode": "awsvpc",
+            "IPv4Addresses": [
+              "172.31.60.203"
+            ],
+            "AttachmentIndex": 0,
+            "MACAddress": "06:82:20:67:28:07",
+            "IPv4SubnetCIDRBlock": "172.31.48.0/20",
+            "DomainNameServers": [
+              "172.31.0.2"
+            ],
+            "DomainNameSearchList": [
+              "ec2.internal"
+            ],
+            "PrivateDNSName": "ip-172-31-60-203.ec2.internal",
+            "SubnetGatewayIpv4Address": "172.31.48.1/20"
+          }
+        ],
+        "Snapshotter": "overlayfs"
+      },
+      {
+        "DockerId": "ee6ae85e9b3d4716895a77c8c004b745-3617333034-internal",
+        "Name": "aws-fargate-pause",
+        "DockerName": "aws-fargate-pause",
+        "Image": "aws-fargate-pause",
+        "ImageID": "sha256:259303732263c7cb7d489cb2885a3e1301df6561b2867cfa04bdcc1969796dd2",
+        "Labels": {
+          "com.amazonaws.ecs.cluster": "arn:aws:ecs:us-east-1:565139240937:cluster/gemma-cluster",
+          "com.amazonaws.ecs.container-name": "aws-fargate-pause",
+          "com.amazonaws.ecs.task-arn": "arn:aws:ecs:us-east-1:565139240937:task/gemma-cluster/ee6ae85e9b3d4716895a77c8c004b745",
+          "com.amazonaws.ecs.task-definition-family": "ai-task-def-sidecar",
+          "com.amazonaws.ecs.task-definition-version": "24"
+        },
+        "DesiredStatus": "RUNNING",
+        "KnownStatus": "RUNNING",
+        "Limits": {},
+        "CreatedAt": "2026-07-09T10:33:51.264995643Z",
+        "StartedAt": "2026-07-09T10:33:51.264995643Z",
+        "Type": "NORMAL",
+        "Networks": [
+          {
+            "NetworkMode": "awsvpc",
+            "IPv4Addresses": [
+              "172.31.60.203"
+            ],
+            "AttachmentIndex": 0,
+            "MACAddress": "06:82:20:67:28:07",
+            "IPv4SubnetCIDRBlock": "172.31.48.0/20",
+            "DomainNameServers": [
+              "172.31.0.2"
+            ],
+            "DomainNameSearchList": [
+              "ec2.internal"
+            ],
+            "PrivateDNSName": "ip-172-31-60-203.ec2.internal",
+            "SubnetGatewayIpv4Address": "172.31.48.1/20"
+          }
+        ],
+        "Snapshotter": "overlayfs"
+      }
+    ],
+    "errors": []
+  },
+  "per_container_inventory": [
+    {
+      "name": "ai-test-container",
+      "image": "565139240937.dkr.ecr.us-east-1.amazonaws.com/gemma4:latest",
+      "docker_id": "ee6ae85e9b3d4716895a77c8c004b745-0434965980",
+      "known_status": "RUNNING",
+      "ports": [],
+      "ai_hints": [
+        "name:ai-test-container",
+        "com.amazonaws.ecs.container-name=ai-test-container",
+        "com.amazonaws.ecs.task-definition-family=ai-task-def-sidecar"
+      ]
+    },
+    {
+      "name": "ai-inventory-sidecar",
+      "image": "565139240937.dkr.ecr.us-east-1.amazonaws.com/ai-inventory-final:latest",
+      "docker_id": "ee6ae85e9b3d4716895a77c8c004b745-1080623096",
+      "known_status": "RUNNING",
+      "ports": [],
+      "ai_hints": [
+        "name:ai-inventory-sidecar",
+        "image:565139240937.dkr.ecr.us-east-1.amazonaws.com/ai-inventory-final:latest",
+        "com.amazonaws.ecs.container-name=ai-inventory-sidecar",
+        "com.amazonaws.ecs.task-definition-family=ai-task-def-sidecar"
+      ]
+    },
+    {
+      "name": "aws-fargate-pause",
+      "image": "aws-fargate-pause",
+      "docker_id": "ee6ae85e9b3d4716895a77c8c004b745-3617333034-internal",
+      "known_status": "RUNNING",
+      "ports": [],
+      "ai_hints": [
+        "com.amazonaws.ecs.task-definition-family=ai-task-def-sidecar"
+      ]
+    }
+  ],
+  "cross_container_inventory": {
+    "containers": [
+      {
+        "name": "ai-test-container",
+        "pid": "1",
+        "root_prefix": "/proc/1/root",
+        "model_files": [],
+        "ai_package_paths": [],
+        "errors": []
+      },
+      {
+        "name": "ai-inventory-sidecar",
+        "pid": "",
+        "root_prefix": "",
+        "model_files": [],
+        "ai_package_paths": [],
+        "errors": [
+          "pid_not_found_via_proc_scan_or_cgroup_match"
+        ]
+      },
+      {
+        "name": "aws-fargate-pause",
+        "pid": "7",
+        "root_prefix": "/proc/7/root",
+        "model_files": [],
+        "ai_package_paths": [],
+        "errors": []
+      }
+    ],
+    "errors": []
+  },
+  "process_inventory": {
+    "lines": [
+      "1 pause           /pause",
+      "7 python          python /opt/ai_inventory/inventory_sidecar_agent.py",
+      "13 python          python /opt/ai_inventory/inventory_sidecar_agent.py",
+      "23 sh              /bin/sh -c python3 -m pip list --format=freeze 2>/dev/null || python -m pip list --format=freeze 2>/dev/null || pip list --format=freeze 2>/dev/null",
+      "24 python3         python3 -m pip list --format=freeze",
+      "27 sh              /bin/sh -c ps -eo pid,comm,args --no-headers",
+      "28 ps              ps -eo pid,comm,args --no-headers"
+    ],
+    "ai_hits": [],
+    "model_hits": [],
+    "errors": []
+  },
+  "package_inventory": {
+    "python_packages": [
+      "boto3==1.43.41",
+      "botocore==1.43.41",
+      "jmespath==1.1.0",
+      "packaging==26.2",
+      "pip==24.0",
+      "python-dateutil==2.9.0.post0",
+      "s3transfer==0.19.0",
+      "setuptools==79.0.1",
+      "six==1.17.0",
+      "urllib3==2.7.0",
+      "wheel==0.46.3"
+    ],
+    "ai_packages": [],
+    "errors": []
+  },
+  "file_inventory": {
+    "model_files": [],
+    "errors": []
+  },
+  "env_inventory": {
+    "ai_hits": [
+      "AI_INVENTORY_S3_BUCKET=my-ai-inventory-bucket",
+      "AI_INVENTORY_S3_PREFIX=ai-inventory"
+    ],
+    "model_hits": [],
+    "domain_hits": []
+  },
+  "network_inventory": {
+    "hits": [],
+    "errors": []
+  },
+  "account_id": "565139240937",
+  "region": "us-east-1",
+  "task_arn": "arn:aws:ecs:us-east-1:565139240937:task/gemma-cluster/ee6ae85e9b3d4716895a77c8c004b745",
+  "cluster": "arn:aws:ecs:us-east-1:565139240937:cluster/gemma-cluster",
+  "container_name": "ai-inventory-sidecar",
+  "container_image": "565139240937.dkr.ecr.us-east-1.amazonaws.com/ai-inventory-final:latest",
+  "signals": [
+    "AI_INVENTORY_S3_BUCKET=my-ai-inventory-bucket",
+    "AI_INVENTORY_S3_PREFIX=ai-inventory"
+  ],
+  "cross_container_signals": [],
+  "summary": {
+    "signal_groups": {
+      "process": 0,
+      "packages": 0,
+      "files": 0,
+      "env": 2,
+      "network": 0,
+      "containers": 8
+    },
+    "signal_count": 10,
+    "signal_type_count": 2,
+    "has_ai_related_content": true,
+    "confidence": "medium",
+    "container_count": 3,
+    "scoring_mode": "full"
+  }
+}

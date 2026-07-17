@@ -1,0 +1,101 @@
+{
+  "scan_time": "2026-07-17T05:47:29.903355+00:00",
+  "account_id": "565139240937",
+  "regions": [
+    "us-east-1",
+    "us-west-2"
+  ],
+  "runtime_observation_enabled": false,
+  "include_stopped_tasks": false,
+  "log_window": {
+    "start": "2026-07-16T05:47:29.903333+00:00",
+    "end": "2026-07-17T05:47:29.903333+00:00"
+  },
+  "clusters": [
+    {
+      "region": "us-east-1",
+      "clusters": [
+        {
+          "cluster_arn": "arn:aws:ecs:us-east-1:565139240937:cluster/ai-cluster-qwen",
+          "tasks": [
+            {
+              "task_arn": "arn:aws:ecs:us-east-1:565139240937:task/ai-cluster-qwen/ff5ffce0c5664f05b1ce60514ee5f3ca",
+              "launch_type": "FARGATE",
+              "task_definition_arn": "arn:aws:ecs:us-east-1:565139240937:task-definition/ai-taskdef-qwen:18",
+              "container_count": 2,
+              "has_ai_usage": true,
+              "confidence": "high",
+              "signal_count": 9,
+              "signal_type_count": 3,
+              "signal_groups": {
+                "image_package": 3,
+                "model_files": 0,
+                "cloud_services": 2,
+                "runtime": 4
+              },
+              "cloud_services": [],
+              "signals": {
+                "text_image_hits": [
+                  "565139240937.dkr.ecr.us-east-1.amazonaws.com/ai-inventory-final:latest",
+                  "AI_INVENTORY_S3_BUCKET=my-ai-inventory-bucket",
+                  "AI_INVENTORY_S3_PREFIX=ai-inventory"
+                ],
+                "text_package_hits": [],
+                "text_model_hits": [],
+                "text_cloud_hits": [
+                  "awslogs:/ecs/ai-taskdef-qwen",
+                  "awslogs:/ecs/ai-taskdef-qwen"
+                ],
+                "ecr_ai_package_hits": [],
+                "log_runtime_ai_hits": [
+                  "  \"s3_uri\": \"s3://my-ai-inventory-bucket/ai-inventory/ai_inventory_ff5ffce0c5664f05b1ce60514ee5f3ca_20260716T054844Z.json\",",
+                  "  \"s3_uri\": \"s3://my-ai-inventory-bucket/ai-inventory/ai_inventory_ff5ffce0c5664f05b1ce60514ee5f3ca_20260716T055345Z.json\",",
+                  "  \"s3_uri\": \"s3://my-ai-inventory-bucket/ai-inventory/ai_inventory_ff5ffce0c5664f05b1ce60514ee5f3ca_20260716T055845Z.json\",",
+                  "  \"s3_uri\": \"s3://my-ai-inventory-bucket/ai-inventory/ai_inventory_ff5ffce0c5664f05b1ce60514ee5f3ca_20260716T060346Z.json\","
+                ],
+                "log_runtime_model_hits": [],
+                "log_runtime_cloud_hits": []
+              },
+              "ecr_scans": [
+                {
+                  "image": "565139240937.dkr.ecr.us-east-1.amazonaws.com/qwen3-runtime@sha256:3532f8149f7840f63a5c90abd2f37c3425a76763a4be90f080b749dde2355c39",
+                  "scan_supported": true,
+                  "scan_status": "unknown",
+                  "ai_package_hits": [],
+                  "errors": []
+                },
+                {
+                  "image": "565139240937.dkr.ecr.us-east-1.amazonaws.com/ai-inventory-final:latest",
+                  "scan_supported": true,
+                  "scan_status": "unknown",
+                  "ai_package_hits": [],
+                  "errors": []
+                }
+              ],
+              "runtime_log_errors": []
+            }
+          ],
+          "error": ""
+        },
+        {
+          "cluster_arn": "arn:aws:ecs:us-east-1:565139240937:cluster/gemma-cluster",
+          "tasks": [],
+          "error": ""
+        }
+      ],
+      "error": ""
+    },
+    {
+      "region": "us-west-2",
+      "clusters": [],
+      "error": ""
+    }
+  ],
+  "summary": {
+    "cluster_count": 1,
+    "task_count": 1,
+    "stopped_task_count": 0,
+    "task_with_ai_usage": 1,
+    "runtime_tasks_observed": 0
+  }
+}

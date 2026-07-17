@@ -1,0 +1,2 @@
+time,account_id,region,cluster_arn,task_arn,launch_type,container_count,has_ai_usage,confidence,signal_count,image_package_hit_count,model_file_hit_count,cloud_service_hit_count,runtime_hit_count,error
+2026-07-17T05:47:29.903355+00:00,565139240937,us-east-1,arn:aws:ecs:us-east-1:565139240937:cluster/ai-cluster-qwen,arn:aws:ecs:us-east-1:565139240937:task/ai-cluster-qwen/ff5ffce0c5664f05b1ce60514ee5f3ca,FARGATE,2,True,high,9,3,0,2,4,

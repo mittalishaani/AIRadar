@@ -1,0 +1,71 @@
+{
+  "scan_time": "2026-07-09T10:34:00.008439+00:00",
+  "management_account": "565139240937",
+  "accounts": [
+    "565139240937"
+  ],
+  "regions": [
+    "us-east-1",
+    "us-west-2"
+  ],
+  "dry_run": false,
+  "sidecar": {
+    "name": "ai-inventory-sidecar",
+    "image": "565139240937.dkr.ecr.us-east-1.amazonaws.com/ai-inventory-final:latest",
+    "report_s3_bucket": "my-ai-inventory-bucket",
+    "report_s3_prefix": "ai-inventory",
+    "interval_seconds": 300,
+    "scoring_mode": "full",
+    "task_role_arn": ""
+  },
+  "results": [
+    {
+      "account_id": "565139240937",
+      "region": "us-east-1",
+      "clusters": [
+        {
+          "cluster_arn": "arn:aws:ecs:us-east-1:565139240937:cluster/ai-cluster-qwen",
+          "services": [
+            {
+              "service_arn": "arn:aws:ecs:us-east-1:565139240937:service/ai-cluster-qwen/ai-taskdef-qwen-service-vl8sad3c",
+              "service_name": "ai-taskdef-qwen-service-vl8sad3c",
+              "previous_task_definition": "arn:aws:ecs:us-east-1:565139240937:task-definition/ai-taskdef-qwen:17",
+              "status": "updated_existing_sidecar",
+              "new_task_definition": "arn:aws:ecs:us-east-1:565139240937:task-definition/ai-taskdef-qwen:18",
+              "error": ""
+            }
+          ]
+        },
+        {
+          "cluster_arn": "arn:aws:ecs:us-east-1:565139240937:cluster/gemma-cluster",
+          "services": [
+            {
+              "service_arn": "arn:aws:ecs:us-east-1:565139240937:service/gemma-cluster/ai-task-def-sidecar-service-f7bw5h5a",
+              "service_name": "ai-task-def-sidecar-service-f7bw5h5a",
+              "previous_task_definition": "arn:aws:ecs:us-east-1:565139240937:task-definition/ai-task-def-sidecar:24",
+              "status": "updated_existing_sidecar",
+              "new_task_definition": "arn:aws:ecs:us-east-1:565139240937:task-definition/ai-task-def-sidecar:25",
+              "error": ""
+            }
+          ]
+        }
+      ],
+      "error": ""
+    },
+    {
+      "account_id": "565139240937",
+      "region": "us-west-2",
+      "clusters": [],
+      "error": ""
+    }
+  ],
+  "summary": {
+    "total_services": 2,
+    "updated": 0,
+    "planned": 0,
+    "updated_existing_sidecar": 2,
+    "planned_update_existing_sidecar": 0,
+    "already_present": 0,
+    "errors": 0
+  }
+}
